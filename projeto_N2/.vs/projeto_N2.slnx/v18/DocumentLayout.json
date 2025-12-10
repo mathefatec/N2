@@ -1,0 +1,535 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|d:\\prova_n1_adsva1_1s_2025\\projeto_n2\\projeto_n2\\applicationevents.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|solutionrelative:applicationevents.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|d:\\prova_n1_adsva1_1s_2025\\projeto_n2\\projeto_n2\\cliente.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|solutionrelative:cliente.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|d:\\prova_n1_adsva1_1s_2025\\projeto_n2\\projeto_n2\\clientedao.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|solutionrelative:clientedao.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|d:\\prova_n1_adsva1_1s_2025\\projeto_n2\\projeto_n2\\conex\u00E3o.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|solutionrelative:conex\u00E3o.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|d:\\prova_n1_adsva1_1s_2025\\projeto_n2\\projeto_n2\\estoque.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|solutionrelative:estoque.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|d:\\prova_n1_adsva1_1s_2025\\projeto_n2\\projeto_n2\\estoquedao.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|solutionrelative:estoquedao.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|d:\\prova_n1_adsva1_1s_2025\\projeto_n2\\projeto_n2\\frm_cad_cliente.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|solutionrelative:frm_cad_cliente.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|d:\\prova_n1_adsva1_1s_2025\\projeto_n2\\projeto_n2\\frm_cad_fun.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|solutionrelative:frm_cad_fun.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|d:\\prova_n1_adsva1_1s_2025\\projeto_n2\\projeto_n2\\frm_estoque.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|solutionrelative:frm_estoque.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|d:\\prova_n1_adsva1_1s_2025\\projeto_n2\\projeto_n2\\frm_help.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|solutionrelative:frm_help.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|d:\\prova_n1_adsva1_1s_2025\\projeto_n2\\projeto_n2\\frm_login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|solutionrelative:frm_login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|d:\\prova_n1_adsva1_1s_2025\\projeto_n2\\projeto_n2\\frm_pag_principal.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|solutionrelative:frm_pag_principal.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|d:\\prova_n1_adsva1_1s_2025\\projeto_n2\\projeto_n2\\frm_registrar_pedido.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|solutionrelative:frm_registrar_pedido.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|d:\\prova_n1_adsva1_1s_2025\\projeto_n2\\projeto_n2\\frm_relat_clientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|solutionrelative:frm_relat_clientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|d:\\prova_n1_adsva1_1s_2025\\projeto_n2\\projeto_n2\\frm_relat_estoque.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|solutionrelative:frm_relat_estoque.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|d:\\prova_n1_adsva1_1s_2025\\projeto_n2\\projeto_n2\\frm_relat_financas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|solutionrelative:frm_relat_financas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|d:\\prova_n1_adsva1_1s_2025\\projeto_n2\\projeto_n2\\frm_relat_pedidos.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|solutionrelative:frm_relat_pedidos.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|d:\\prova_n1_adsva1_1s_2025\\projeto_n2\\projeto_n2\\frm_estoque.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|solutionrelative:frm_estoque.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|d:\\prova_n1_adsva1_1s_2025\\projeto_n2\\projeto_n2\\frm_relat_clientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|solutionrelative:frm_relat_clientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|d:\\prova_n1_adsva1_1s_2025\\projeto_n2\\projeto_n2\\pedidodao.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|solutionrelative:pedidodao.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|d:\\prova_n1_adsva1_1s_2025\\projeto_n2\\projeto_n2\\frm_relat_pedidos.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|solutionrelative:frm_relat_pedidos.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|d:\\prova_n1_adsva1_1s_2025\\projeto_n2\\projeto_n2\\frm_registrar_pedido.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|solutionrelative:frm_registrar_pedido.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|d:\\prova_n1_adsva1_1s_2025\\projeto_n2\\projeto_n2\\frm_cad_cliente.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|solutionrelative:frm_cad_cliente.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|d:\\prova_n1_adsva1_1s_2025\\projeto_n2\\projeto_n2\\pedido.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|solutionrelative:pedido.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|d:\\prova_n1_adsva1_1s_2025\\projeto_n2\\projeto_n2\\usuariodao.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|solutionrelative:usuariodao.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|d:\\prova_n1_adsva1_1s_2025\\projeto_n2\\projeto_n2\\frm_relat_estoque.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|solutionrelative:frm_relat_estoque.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|d:\\prova_n1_adsva1_1s_2025\\projeto_n2\\projeto_n2\\frm_pag_principal.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|solutionrelative:frm_pag_principal.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|d:\\prova_n1_adsva1_1s_2025\\projeto_n2\\projeto_n2\\frm_relat_financas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|solutionrelative:frm_relat_financas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|d:\\prova_n1_adsva1_1s_2025\\projeto_n2\\projeto_n2\\frm_estoque.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|solutionrelative:frm_estoque.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|d:\\prova_n1_adsva1_1s_2025\\projeto_n2\\projeto_n2\\frm_estoque.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|solutionrelative:frm_estoque.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|d:\\prova_n1_adsva1_1s_2025\\projeto_n2\\projeto_n2\\frm_cad_fun.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{B70589A7-82BD-06D4-F697-A869279E121D}|projeto_N2.vbproj|solutionrelative:frm_cad_fun.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frm_registrar_pedido.vb",
+              "DocumentMoniker": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_registrar_pedido.vb",
+              "RelativeDocumentMoniker": "frm_registrar_pedido.vb",
+              "ToolTip": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_registrar_pedido.vb",
+              "RelativeToolTip": "frm_registrar_pedido.vb",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAAAHsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-28T15:43:51.085Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApplicationEvents.vb",
+              "DocumentMoniker": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\ApplicationEvents.vb",
+              "RelativeDocumentMoniker": "ApplicationEvents.vb",
+              "ToolTip": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\ApplicationEvents.vb",
+              "RelativeToolTip": "ApplicationEvents.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-10T01:19:05.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "estoqueDAO.vb",
+              "DocumentMoniker": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\estoqueDAO.vb",
+              "RelativeDocumentMoniker": "estoqueDAO.vb",
+              "ToolTip": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\estoqueDAO.vb",
+              "RelativeToolTip": "estoqueDAO.vb",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAGoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-28T14:21:48.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "estoque.vb",
+              "DocumentMoniker": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\estoque.vb",
+              "RelativeDocumentMoniker": "estoque.vb",
+              "ToolTip": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\estoque.vb",
+              "RelativeToolTip": "estoque.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-28T14:20:51.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "conex\u00E3o.vb",
+              "DocumentMoniker": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\conex\u00E3o.vb",
+              "RelativeDocumentMoniker": "conex\u00E3o.vb",
+              "ToolTip": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\conex\u00E3o.vb",
+              "RelativeToolTip": "conex\u00E3o.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-28T13:46:03.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "clienteDAO.vb",
+              "DocumentMoniker": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\clienteDAO.vb",
+              "RelativeDocumentMoniker": "clienteDAO.vb",
+              "ToolTip": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\clienteDAO.vb",
+              "RelativeToolTip": "clienteDAO.vb",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAGEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-01T00:31:50.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "cliente.vb",
+              "DocumentMoniker": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\cliente.vb",
+              "RelativeDocumentMoniker": "cliente.vb",
+              "ToolTip": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\cliente.vb",
+              "RelativeToolTip": "cliente.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-01T00:30:45.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frm_cad_cliente.vb",
+              "DocumentMoniker": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_cad_cliente.vb",
+              "RelativeDocumentMoniker": "frm_cad_cliente.vb",
+              "ToolTip": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_cad_cliente.vb",
+              "RelativeToolTip": "frm_cad_cliente.vb",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-28T03:32:20.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frm_cad_fun.vb",
+              "DocumentMoniker": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_cad_fun.vb",
+              "RelativeDocumentMoniker": "frm_cad_fun.vb",
+              "ToolTip": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_cad_fun.vb",
+              "RelativeToolTip": "frm_cad_fun.vb",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAqwEAAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-28T04:18:36.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frm_estoque.vb",
+              "DocumentMoniker": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_estoque.vb",
+              "RelativeDocumentMoniker": "frm_estoque.vb",
+              "ToolTip": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_estoque.vb",
+              "RelativeToolTip": "frm_estoque.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-28T14:48:49.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frm_help.vb",
+              "DocumentMoniker": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_help.vb",
+              "RelativeDocumentMoniker": "frm_help.vb",
+              "ToolTip": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_help.vb",
+              "RelativeToolTip": "frm_help.vb",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-10T01:17:38.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frm_pag_principal.vb",
+              "DocumentMoniker": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_pag_principal.vb",
+              "RelativeDocumentMoniker": "frm_pag_principal.vb",
+              "ToolTip": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_pag_principal.vb",
+              "RelativeToolTip": "frm_pag_principal.vb",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-10T01:17:04.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "frm_relat_estoque.vb",
+              "DocumentMoniker": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_relat_estoque.vb",
+              "RelativeDocumentMoniker": "frm_relat_estoque.vb",
+              "ToolTip": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_relat_estoque.vb",
+              "RelativeToolTip": "frm_relat_estoque.vb",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-04T16:57:32.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "frm_relat_financas.vb",
+              "DocumentMoniker": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_relat_financas.vb",
+              "RelativeDocumentMoniker": "frm_relat_financas.vb",
+              "ToolTip": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_relat_financas.vb",
+              "RelativeToolTip": "frm_relat_financas.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-10T01:14:48.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frm_login.vb",
+              "DocumentMoniker": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_login.vb",
+              "RelativeDocumentMoniker": "frm_login.vb",
+              "ToolTip": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_login.vb",
+              "RelativeToolTip": "frm_login.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-28T15:49:47.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frm_relat_clientes.vb",
+              "DocumentMoniker": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_relat_clientes.vb",
+              "RelativeDocumentMoniker": "frm_relat_clientes.vb",
+              "ToolTip": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_relat_clientes.vb",
+              "RelativeToolTip": "frm_relat_clientes.vb",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-01T00:35:09.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "frm_relat_clientes.vb [Projeto]",
+              "DocumentMoniker": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_relat_clientes.vb",
+              "RelativeDocumentMoniker": "frm_relat_clientes.vb",
+              "ToolTip": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_relat_clientes.vb [Projeto]",
+              "RelativeToolTip": "frm_relat_clientes.vb [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-01T00:28:13.226Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "frm_registrar_pedido.vb [Projeto]",
+              "DocumentMoniker": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_registrar_pedido.vb",
+              "RelativeDocumentMoniker": "frm_registrar_pedido.vb",
+              "ToolTip": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_registrar_pedido.vb [Projeto]",
+              "RelativeToolTip": "frm_registrar_pedido.vb [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-28T14:59:18.577Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "frm_relat_pedidos.vb",
+              "DocumentMoniker": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_relat_pedidos.vb",
+              "RelativeDocumentMoniker": "frm_relat_pedidos.vb",
+              "ToolTip": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_relat_pedidos.vb",
+              "RelativeToolTip": "frm_relat_pedidos.vb",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-01T01:51:04.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "frm_estoque.vb [Projeto]",
+              "DocumentMoniker": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_estoque.vb",
+              "RelativeDocumentMoniker": "frm_estoque.vb",
+              "ToolTip": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_estoque.vb [Projeto]",
+              "RelativeToolTip": "frm_estoque.vb [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-28T14:01:30.721Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "pedidoDAO.vb",
+              "DocumentMoniker": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\pedidoDAO.vb",
+              "RelativeDocumentMoniker": "pedidoDAO.vb",
+              "ToolTip": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\pedidoDAO.vb",
+              "RelativeToolTip": "pedidoDAO.vb",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAADQAAACfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-28T15:42:38.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "frm_relat_pedidos.vb [Projeto]",
+              "DocumentMoniker": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_relat_pedidos.vb",
+              "RelativeDocumentMoniker": "frm_relat_pedidos.vb",
+              "ToolTip": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_relat_pedidos.vb [Projeto]",
+              "RelativeToolTip": "frm_relat_pedidos.vb [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-01T01:37:51.66Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "frm_cad_cliente.vb [Projeto]",
+              "DocumentMoniker": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_cad_cliente.vb",
+              "RelativeDocumentMoniker": "frm_cad_cliente.vb",
+              "ToolTip": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_cad_cliente.vb [Projeto]",
+              "RelativeToolTip": "frm_cad_cliente.vb [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-28T03:22:18.234Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "pedido.vb",
+              "DocumentMoniker": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\pedido.vb",
+              "RelativeDocumentMoniker": "pedido.vb",
+              "ToolTip": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\pedido.vb",
+              "RelativeToolTip": "pedido.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-28T15:40:43.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "usuarioDAO.vb",
+              "DocumentMoniker": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\usuarioDAO.vb",
+              "RelativeDocumentMoniker": "usuarioDAO.vb",
+              "ToolTip": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\usuarioDAO.vb",
+              "RelativeToolTip": "usuarioDAO.vb",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAACwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-28T13:31:01.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "frm_relat_estoque.vb [Projeto]",
+              "DocumentMoniker": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_relat_estoque.vb",
+              "RelativeDocumentMoniker": "frm_relat_estoque.vb",
+              "ToolTip": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_relat_estoque.vb [Projeto]",
+              "RelativeToolTip": "frm_relat_estoque.vb [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-01T00:36:56.913Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "frm_pag_principal.vb [Projeto]",
+              "DocumentMoniker": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_pag_principal.vb",
+              "RelativeDocumentMoniker": "frm_pag_principal.vb",
+              "ToolTip": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_pag_principal.vb [Projeto]",
+              "RelativeToolTip": "frm_pag_principal.vb [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-02T02:33:07.352Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "frm_relat_financas.vb [Projeto]",
+              "DocumentMoniker": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_relat_financas.vb",
+              "RelativeDocumentMoniker": "frm_relat_financas.vb",
+              "ToolTip": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_relat_financas.vb [Projeto]",
+              "RelativeToolTip": "frm_relat_financas.vb [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-01T01:28:50.291Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "frm_estoque.resx",
+              "DocumentMoniker": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_estoque.resx",
+              "RelativeDocumentMoniker": "frm_estoque.resx",
+              "ToolTip": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_estoque.resx",
+              "RelativeToolTip": "frm_estoque.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-12-01T00:32:56.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "frm_estoque.Designer.vb",
+              "DocumentMoniker": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_estoque.Designer.vb",
+              "RelativeDocumentMoniker": "frm_estoque.Designer.vb",
+              "ToolTip": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_estoque.Designer.vb",
+              "RelativeToolTip": "frm_estoque.Designer.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-01T00:32:48.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "frm_cad_fun.vb [Projeto]",
+              "DocumentMoniker": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_cad_fun.vb",
+              "RelativeDocumentMoniker": "frm_cad_fun.vb",
+              "ToolTip": "D:\\PROVA_N1_ADSVA1_1S_2025\\projeto_n2\\projeto_N2\\frm_cad_fun.vb [Projeto]",
+              "RelativeToolTip": "frm_cad_fun.vb [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-28T03:20:36.089Z",
+              "EditorCaption": " [Projeto]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

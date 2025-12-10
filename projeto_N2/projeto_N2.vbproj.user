@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="frm_cad_cliente.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_cad_fun.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_estoque.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_help.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_login.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_pag_principal.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_registrar_pedido.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_relat_clientes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_relat_estoque.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_relat_financas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_relat_pedidos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
